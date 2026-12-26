@@ -1,0 +1,10 @@
+name: ara4567
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Friendly Tournaments Chronicler — friendly tournaments chronicler with timeline, milestones, notes and retrospective (ARA 4567, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4567:
+    main: src/main.cr
